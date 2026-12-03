@@ -27,14 +27,18 @@ export class RaceHud {
     this.nitroFill = s.rectangle(895, 36, 110, 10, 0x00e5ff, 1).setOrigin(0, 0.5).setScrollFactor(0);
     // Position tower (left).
     this.tower = s.text(14, 70, '', { fontSize: '15px', color: '#ffffff', fontFamily: 'Arial, sans-serif', backgroundColor: 'rgba(20,10,46,0.7)', padding: { x: 8, y: 6 }, lineSpacing: 4 }).setScrollFactor(0);
-    // Minimap (bottom right).
-    this.mapBg = s.rectangle(W - 118, H - 82, 216, 144, 0x140a2e, 0.75).setScrollFactor(0).setStrokeStyle(1, 0xffffff, 0.35);
+    // Minimap (top right, below the top bar): the whole circuit as a
+    // corner map — track outline + live car dots (player highlighted).
+    this.mapBg = s.rectangle(W - 130, 140, 240, 160, 0x140a2e, 0.75).setScrollFactor(0).setStrokeStyle(1, 0xffffff, 0.35);
     this.mapGfx = s.graphics().setScrollFactor(0);
     // Tutorial banner (bottom centre).
     this.tutBg = s.rectangle(W / 2, H - 34, 640, 34, 0x140a2e, 0.85).setScrollFactor(0);
     this.tutText = s.text(W / 2, H - 34, '', { fontSize: '17px', color: '#ffe9b0', fontFamily: 'Arial, sans-serif' }).setOrigin(0.5).setScrollFactor(0);
     // Toast (centre, under the bar).
     this.toastText = s.text(W / 2, 78, '', { fontSize: '22px', color: '#ffd76a', fontFamily: 'Arial, sans-serif', fontStyle: 'bold', stroke: '#000000', strokeThickness: 4 }).setOrigin(0.5).setScrollFactor(0).setVisible(false);
+    // Draft indicator (centre, just under the top bar): shown while the
+    // player sits in a rival's slipstream.
+    this.draftText = s.text(W / 2, 56, '', { fontSize: '16px', color: '#9fe8ff', fontFamily: 'Arial, sans-serif', fontStyle: 'bold', stroke: '#000000', strokeThickness: 3 }).setOrigin(0.5).setScrollFactor(0).setVisible(false);
     // Countdown (centre).
     this.countText = s.text(W / 2, H / 2 - 40, '', { fontSize: '96px', color: '#ffffff', fontFamily: 'Arial, sans-serif', fontStyle: 'bold', stroke: '#ff7a1a', strokeThickness: 8 }).setOrigin(0.5).setScrollFactor(0);
     this.countDots = [];
@@ -78,6 +82,10 @@ export class RaceHud {
       this.gapText.setText(`${t('gap')} +${gap.seconds.toFixed(1)}s`).setColor(gap.seconds < 1 ? '#ffd76a' : '#7fe7ff');
     }
     this.speedText.setText(`${speedKmh(player)} km/h`);
+    // Draft indicator: only while racing, tucked behind a rival.
+    const drafting = race.phase === 'racing' && player.drafting;
+    this.draftText.setVisible(drafting);
+    if (drafting) this.draftText.setText(`≫ ${t('draft')} ≪`);
     const nw = 110 * Math.max(0, player.nitro) / 100;
     this.nitroFill.width = nw;
     this.nitroFill.setFillStyle(player.nitroActive ? 0xff9d00 : 0x00e5ff, 1);
@@ -105,8 +113,9 @@ export class RaceHud {
     g.clear();
     const track = this.race.track;
     const minX = 300, maxX = 3300, minY = 300, maxY = 2000;
-    const ox = W - 216, oy = H - 144;
-    const sx = 196 / (maxX - minX), sy = 124 / (maxY - minY);
+    // Map rect: x 1030-1270, y 60-220 (240x160 box centred at W-130, 140).
+    const ox = W - 250, oy = 60;
+    const sx = 220 / (maxX - minX), sy = 140 / (maxY - minY);
     const px = (x) => ox + 10 + (x - minX) * sx;
     const py = (y) => oy + 10 + (y - minY) * sy;
     g.lineStyle(5, 0x3a3f4a, 1);
