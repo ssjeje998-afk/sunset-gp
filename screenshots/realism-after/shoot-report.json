@@ -1,0 +1,107 @@
+{
+  "shots": {
+    "c2-coast-chase": {
+      "scene": "race",
+      "camMode": "chase",
+      "fps": 50,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 3.4,
+      "position": 2,
+      "lap": 1,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": 0.03658683037333079,
+      "mistakes": 0,
+      "mistakeActive": false,
+      "driftTier": 0,
+      "padDs": 428.93877044249507,
+      "padCount": 5,
+      "speed": 421,
+      "nitro": 17,
+      "paused": false,
+      "carPos": [
+        1772,
+        1874,
+        0
+      ],
+      "camPos": [
+        129.3,
+        4.4,
+        149.9
+      ]
+    },
+    "c3-coast-hood": {
+      "scene": "race",
+      "camMode": "hood",
+      "fps": 46,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 7.4,
+      "position": 3,
+      "lap": 1,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": 0.051520670604445394,
+      "mistakes": 1,
+      "mistakeActive": true,
+      "driftTier": 1,
+      "padDs": 1364.1355060207675,
+      "padCount": 5,
+      "speed": 346,
+      "nitro": 22,
+      "paused": false,
+      "carPos": [
+        3158,
+        700,
+        -2.28
+      ],
+      "camPos": [
+        252.1,
+        1.6,
+        55.3
+      ]
+    },
+    "c4-cover": {
+      "scene": "race",
+      "camMode": "chase",
+      "fps": 51,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 2.9,
+      "position": 3,
+      "lap": 1,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": 0.01700193641422111,
+      "mistakes": 0,
+      "mistakeActive": false,
+      "driftTier": 0,
+      "padDs": 636.804965329749,
+      "padCount": 5,
+      "speed": 370,
+      "nitro": 95,
+      "paused": false,
+      "carPos": [
+        1565,
+        1952,
+        -0.01
+      ],
+      "camPos": [
+        112.9,
+        4.4,
+        156.3
+      ]
+    }
+  },
+  "errors": [
+    "pageerror: Failed to resolve module specifier \"three\". Relative references must start with either \"/\", \"./\", or \"../\".",
+    "pageerror: Failed to resolve module specifier \"three\". Relative references must start with either \"/\", \"./\", or \"../\"."
+  ],
+  "failed_requests": [],
+  "failures": [
+    "C1 title: Page.wait_for_function: Timeout 60000ms exceeded.",
+    "C5 results: Page.wait_for_function: Timeout 60000ms exceeded."
+  ],
+  "verdict": "FAIL"
+}

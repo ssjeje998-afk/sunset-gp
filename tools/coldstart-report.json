@@ -1,0 +1,545 @@
+{
+  "median_ms": {
+    "first_paint": 4707,
+    "fcp": 8680,
+    "title_visible": 13356,
+    "title_ready": 17791,
+    "first_frame": 22390,
+    "glb_loaded": 27088
+  },
+  "runs": [
+    {
+      "tag": "run1",
+      "first_paint": 183,
+      "fcp": 4806,
+      "title_visible": 8680,
+      "title_ready": 13191,
+      "first_frame": 17498,
+      "glb_loaded": 21906,
+      "inpage": {
+        "navResponseEnd": 16,
+        "paint": {
+          "first-paint": 180,
+          "first-contentful-paint": 180
+        },
+        "resources": [
+          {
+            "name": "vendor/three.module.min.js",
+            "start": 19,
+            "end": 41,
+            "dur": 23,
+            "size": 339208
+          },
+          {
+            "name": "vendor/three.core.min.js",
+            "start": 19,
+            "end": 40,
+            "dur": 21,
+            "size": 381424
+          },
+          {
+            "name": "utils/BufferGeometryUtils.js",
+            "start": 19,
+            "end": 33,
+            "dur": 14,
+            "size": 35839
+          },
+          {
+            "name": "loaders/GLTFLoader.js",
+            "start": 19,
+            "end": 43,
+            "dur": 24,
+            "size": 115039
+          },
+          {
+            "name": "src/main.js",
+            "start": 19,
+            "end": 34,
+            "dur": 14,
+            "size": 16961
+          },
+          {
+            "name": "src/hud.js",
+            "start": 176,
+            "end": 194,
+            "dur": 19,
+            "size": 14462
+          },
+          {
+            "name": "src/world.js",
+            "start": 176,
+            "end": 197,
+            "dur": 22,
+            "size": 44034
+          },
+          {
+            "name": "src/race.js",
+            "start": 176,
+            "end": 194,
+            "dur": 18,
+            "size": 16416
+          },
+          {
+            "name": "src/ai.js",
+            "start": 176,
+            "end": 199,
+            "dur": 23,
+            "size": 11453
+          },
+          {
+            "name": "src/achievements.js",
+            "start": 176,
+            "end": 199,
+            "dur": 24,
+            "size": 3192
+          },
+          {
+            "name": "src/audio.js",
+            "start": 176,
+            "end": 202,
+            "dur": 26,
+            "size": 7652
+          },
+          {
+            "name": "src/track.js",
+            "start": 176,
+            "end": 202,
+            "dur": 26,
+            "size": 5894
+          },
+          {
+            "name": "src/car.js",
+            "start": 176,
+            "end": 203,
+            "dur": 27,
+            "size": 7040
+          },
+          {
+            "name": "src/i18n.js",
+            "start": 176,
+            "end": 202,
+            "dur": 26,
+            "size": 22142
+          },
+          {
+            "name": "assets/sportscar.glb",
+            "start": 399,
+            "end": 407,
+            "dur": 8,
+            "size": 255856
+          }
+        ],
+        "longtasks": [
+          [
+            28,
+            124
+          ],
+          [
+            205,
+            233
+          ],
+          [
+            443,
+            4377
+          ],
+          [
+            4826,
+            1911
+          ],
+          [
+            6742,
+            1885
+          ],
+          [
+            8643,
+            2459
+          ],
+          [
+            11104,
+            2098
+          ],
+          [
+            13203,
+            2099
+          ],
+          [
+            15306,
+            2207
+          ],
+          [
+            17514,
+            2107
+          ],
+          [
+            19623,
+            2297
+          ]
+        ]
+      },
+      "errors": [],
+      "start_clickable": true
+    },
+    {
+      "tag": "run2",
+      "first_paint": 4891,
+      "fcp": 8680,
+      "title_visible": 13356,
+      "title_ready": 17791,
+      "first_frame": 22390,
+      "glb_loaded": 27088,
+      "inpage": {
+        "navResponseEnd": 5,
+        "paint": {
+          "first-paint": 252,
+          "first-contentful-paint": 252
+        },
+        "resources": [
+          {
+            "name": "vendor/three.module.min.js",
+            "start": 14,
+            "end": 93,
+            "dur": 79,
+            "size": 339208
+          },
+          {
+            "name": "utils/BufferGeometryUtils.js",
+            "start": 14,
+            "end": 92,
+            "dur": 78,
+            "size": 35839
+          },
+          {
+            "name": "loaders/GLTFLoader.js",
+            "start": 14,
+            "end": 92,
+            "dur": 78,
+            "size": 115039
+          },
+          {
+            "name": "vendor/three.core.min.js",
+            "start": 14,
+            "end": 85,
+            "dur": 71,
+            "size": 381424
+          },
+          {
+            "name": "src/main.js",
+            "start": 14,
+            "end": 86,
+            "dur": 72,
+            "size": 16961
+          },
+          {
+            "name": "src/world.js",
+            "start": 246,
+            "end": 270,
+            "dur": 24,
+            "size": 44034
+          },
+          {
+            "name": "src/hud.js",
+            "start": 246,
+            "end": 269,
+            "dur": 23,
+            "size": 14462
+          },
+          {
+            "name": "src/ai.js",
+            "start": 246,
+            "end": 271,
+            "dur": 25,
+            "size": 11453
+          },
+          {
+            "name": "src/race.js",
+            "start": 246,
+            "end": 273,
+            "dur": 27,
+            "size": 16416
+          },
+          {
+            "name": "src/audio.js",
+            "start": 246,
+            "end": 276,
+            "dur": 30,
+            "size": 7652
+          },
+          {
+            "name": "src/achievements.js",
+            "start": 246,
+            "end": 276,
+            "dur": 30,
+            "size": 3192
+          },
+          {
+            "name": "src/i18n.js",
+            "start": 246,
+            "end": 278,
+            "dur": 31,
+            "size": 22142
+          },
+          {
+            "name": "src/track.js",
+            "start": 246,
+            "end": 279,
+            "dur": 32,
+            "size": 5894
+          },
+          {
+            "name": "src/car.js",
+            "start": 247,
+            "end": 279,
+            "dur": 33,
+            "size": 7040
+          },
+          {
+            "name": "assets/sportscar.glb",
+            "start": 413,
+            "end": 417,
+            "dur": 4,
+            "size": 255856
+          }
+        ],
+        "longtasks": [
+          [
+            68,
+            144
+          ],
+          [
+            281,
+            218
+          ],
+          [
+            504,
+            4394
+          ],
+          [
+            4901,
+            1872
+          ],
+          [
+            6778,
+            1889
+          ],
+          [
+            8693,
+            2400
+          ],
+          [
+            11143,
+            2164
+          ],
+          [
+            13309,
+            2268
+          ],
+          [
+            15579,
+            2223
+          ],
+          [
+            17806,
+            2372
+          ],
+          [
+            20179,
+            2221
+          ],
+          [
+            22402,
+            2369
+          ],
+          [
+            24773,
+            2328
+          ],
+          [
+            27101,
+            2296
+          ]
+        ]
+      },
+      "errors": [],
+      "start_clickable": true
+    },
+    {
+      "tag": "run3",
+      "first_paint": 4707,
+      "fcp": 8989,
+      "title_visible": 13581,
+      "title_ready": 18361,
+      "first_frame": 23159,
+      "glb_loaded": 28159,
+      "inpage": {
+        "navResponseEnd": 10,
+        "paint": {
+          "first-paint": 192,
+          "first-contentful-paint": 192
+        },
+        "resources": [
+          {
+            "name": "vendor/three.module.min.js",
+            "start": 58,
+            "end": 87,
+            "dur": 28,
+            "size": 339208
+          },
+          {
+            "name": "vendor/three.core.min.js",
+            "start": 58,
+            "end": 88,
+            "dur": 29,
+            "size": 381424
+          },
+          {
+            "name": "utils/BufferGeometryUtils.js",
+            "start": 59,
+            "end": 80,
+            "dur": 22,
+            "size": 35839
+          },
+          {
+            "name": "loaders/GLTFLoader.js",
+            "start": 59,
+            "end": 81,
+            "dur": 22,
+            "size": 115039
+          },
+          {
+            "name": "src/main.js",
+            "start": 59,
+            "end": 74,
+            "dur": 15,
+            "size": 16961
+          },
+          {
+            "name": "src/world.js",
+            "start": 185,
+            "end": 199,
+            "dur": 13,
+            "size": 44034
+          },
+          {
+            "name": "src/hud.js",
+            "start": 185,
+            "end": 200,
+            "dur": 15,
+            "size": 14462
+          },
+          {
+            "name": "src/race.js",
+            "start": 185,
+            "end": 195,
+            "dur": 10,
+            "size": 16416
+          },
+          {
+            "name": "src/achievements.js",
+            "start": 186,
+            "end": 194,
+            "dur": 9,
+            "size": 3192
+          },
+          {
+            "name": "src/ai.js",
+            "start": 186,
+            "end": 197,
+            "dur": 12,
+            "size": 11453
+          },
+          {
+            "name": "src/audio.js",
+            "start": 186,
+            "end": 202,
+            "dur": 17,
+            "size": 7652
+          },
+          {
+            "name": "src/track.js",
+            "start": 186,
+            "end": 202,
+            "dur": 16,
+            "size": 5894
+          },
+          {
+            "name": "src/car.js",
+            "start": 186,
+            "end": 202,
+            "dur": 16,
+            "size": 7040
+          },
+          {
+            "name": "src/i18n.js",
+            "start": 186,
+            "end": 200,
+            "dur": 14,
+            "size": 22142
+          },
+          {
+            "name": "assets/sportscar.glb",
+            "start": 382,
+            "end": 394,
+            "dur": 12,
+            "size": 255856
+          }
+        ],
+        "longtasks": [
+          [
+            63,
+            103
+          ],
+          [
+            206,
+            212
+          ],
+          [
+            418,
+            4291
+          ],
+          [
+            4712,
+            2069
+          ],
+          [
+            6786,
+            2196
+          ],
+          [
+            8998,
+            2482
+          ],
+          [
+            11482,
+            2107
+          ],
+          [
+            13590,
+            2395
+          ],
+          [
+            15987,
+            2380
+          ],
+          [
+            18368,
+            2219
+          ],
+          [
+            20588,
+            2578
+          ],
+          [
+            23167,
+            2503
+          ],
+          [
+            25671,
+            2496
+          ]
+        ]
+      },
+      "errors": [],
+      "start_clickable": true
+    }
+  ]
+}

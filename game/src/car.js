@@ -1,7 +1,4 @@
-// car.js — one car's physics on the rail model: distance-along-track (s),
-// lateral offset (d), speed (v). Steering moves the car across the track,
-// braking early pays off in corners, going wide costs speed but never stops
-// the car. Pure math, no Phaser: the headless tests import this in Node.
+// car.js — one car's physics on the rail model (s, d, v). Pure math.
 import { trackPointAt, trackCurvatureAt, cornerSpeedLimit, idealLineAt, HALF_WIDTH, RUNOFF } from './track.js';
 
 export const KMH_PER_PXS = 0.6;
@@ -42,12 +39,39 @@ export function createCar(def) {
     lineOffset: def.lineOffset || 0,
     avoidSide: 0,
     avoidTimer: 0,
+    passTarget: null,
     telegraph: 0,
+    // Chase pressure (ai.js): smoothed pace multiplier vs the player.
+    chaseBoost: 1,
+    // AI mistake (ai.js): seconds left running wide, outside of the
+    // corner, and the corner-entry edge flag. mistakeFired is consumed
+    // by race.js; lastMistakeAt enforces the 8 s cooldown.
+    mistakeT: 0,
+    mistakeSide: 0,
+    mistakeFired: false,
+    inCorner: false,
+    lastMistakeAt: -999,
+    mistakes: 0,
     padsHit: 0,
     draftTime: 0,
     contacts: 0,
     lastLapAt: 0,
+    // Fix-tip telemetry (bookkeeping only, no physics): time spent off the
+    // road, and time spent inside the hairpin zone per crossing.
+    offTrackTime: 0,
+    zoneEnter: null,
+    zoneTimes: [],
   };
+}
+
+// Drift multiplier tier (top-bar value, visible before the player acts):
+// charge < 1/3 -> x1, < 2/3 -> x2, full or boosting -> x3.
+export function driftTier(charge, boostT) {
+  if (boostT > 0) return 3;
+  if (charge >= 0.66) return 3;
+  if (charge >= 0.33) return 2;
+  if (charge > 0.02) return 1;
+  return 0;
 }
 
 // input: { throttle 0..1, brake 0..1, steer -1..1, nitro bool }
@@ -147,20 +171,27 @@ export function stepCar(car, input, track, dt, opts) {
   return car;
 }
 
-// Bump only: push two overlapping cars apart laterally and trade a little
-// speed. Nobody ever gets stuck or spun out.
+// Bump only: push two overlapping cars apart laterally and trade a
+// little speed. Nobody ever gets stuck or spun out. The separation is
+// GENTLE on purpose (4 px per substep per car, faster car keeps 85% of
+// the speed difference): the old values (14 px, 60%) were violent — a
+// touch shoved the cars 28 px apart in one substep, so the "distinct
+// bump" counter saw touch-separate-retouch cycles at ~10 Hz and a race
+// reported 60-400 bumps, and the outside car got flung into the runoff
+// by the shove itself. Gentle: a rub separates in ~0.15 s and counts as
+// the one bump it is, and rubbing still costs speed.
 export function resolveContact(a, b) {
   const ds = Math.abs(a.s - b.s);
   const dd = Math.abs(a.d - b.d);
   if (ds > 52 || dd > 36) return false;
   const dir = a.d >= b.d ? 1 : -1;
-  a.d += dir * 14;
-  b.d -= dir * 14;
+  a.d += dir * 4;
+  b.d -= dir * 4;
   const avg = (a.v + b.v) / 2;
-  a.v = avg + (a.v - avg) * 0.6;
-  b.v = avg + (b.v - avg) * 0.6;
-  a.contacts++;
-  b.contacts++;
+  a.v = avg + (a.v - avg) * 0.85;
+  b.v = avg + (b.v - avg) * 0.85;
+  // No counter here: race.js counts distinct bumps (first touch only), so
+  // a sustained rub is 1 bump, not 30 (one per substep).
   return true;
 }
 

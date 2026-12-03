@@ -1,0 +1,105 @@
+{
+  "shots": {
+    "c1-title": {
+      "mechanic": "Draft behind rivals, boost on the straights.",
+      "stats": "1 | TRACK | 5 | CARS | 3 | DIFFICULTIES | 8 | ACHIEVEMENTS | 9 | LANGUAGES | 4 | SKILLS"
+    },
+    "c2-coast-chase": {
+      "scene": "race",
+      "camMode": "chase",
+      "fps": 50,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 3.5,
+      "position": 3,
+      "lap": 0,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": 0.3394530889780138,
+      "driftTier": 0,
+      "padDs": 1078.1086244457983,
+      "padCount": 5,
+      "speed": 263,
+      "nitro": 59,
+      "paused": false,
+      "carPos": [
+        1122,
+        1885,
+        -0.01
+      ],
+      "camPos": [
+        77.9,
+        4.4,
+        150.9
+      ]
+    },
+    "c3-coast-hood": {
+      "scene": "race",
+      "camMode": "hood",
+      "fps": 45,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 8.5,
+      "position": 3,
+      "lap": 1,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": 0.47880331172294,
+      "driftTier": 0,
+      "padDs": 485.2525453023684,
+      "padCount": 5,
+      "speed": 261,
+      "nitro": 72,
+      "paused": false,
+      "carPos": [
+        3140,
+        1542,
+        -1.08
+      ],
+      "camPos": [
+        251.6,
+        1.6,
+        122.6
+      ]
+    },
+    "c4-cover": {
+      "scene": "race",
+      "camMode": "chase",
+      "fps": 50,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 3.8,
+      "position": 3,
+      "lap": 1,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": 0.26866828053072406,
+      "driftTier": 0,
+      "padDs": 683.139558161299,
+      "padCount": 5,
+      "speed": 266,
+      "nitro": 59,
+      "paused": false,
+      "carPos": [
+        1518,
+        1869,
+        -0.01
+      ],
+      "camPos": [
+        109.4,
+        4.4,
+        149.7
+      ]
+    },
+    "c5-results": {
+      "totalTime": 56.63333333333268,
+      "tipKey": "tipContact",
+      "tipText": "💡 TIP — You bumped rivals 18 times — give them room and keep your speed.",
+      "position": 2
+    }
+  },
+  "errors": [],
+  "failed_requests": [],
+  "failures": [],
+  "verdict": "PASS"
+}

@@ -1,0 +1,71 @@
+{
+  "shots": {
+    "m1-mistake": {
+      "scene": "race",
+      "camMode": "chase",
+      "fps": 53,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 1.3,
+      "position": 5,
+      "lap": 0,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": null,
+      "mistakes": 1,
+      "mistakeActive": true,
+      "driftTier": 1,
+      "padDs": 681.3232064571157,
+      "padCount": 5,
+      "speed": 274,
+      "nitro": 72,
+      "paused": false,
+      "carPos": [
+        334,
+        1310,
+        1.54
+      ],
+      "camPos": [
+        26.3,
+        4.5,
+        92.9
+      ],
+      "toast": "Mara clipped the barrier!"
+    },
+    "m2-mistake-wide": {
+      "scene": "race",
+      "camMode": "chase",
+      "fps": 47,
+      "phase": "racing",
+      "countdown": -0.03,
+      "raceTime": 5.8,
+      "position": 4,
+      "lap": 1,
+      "totalTime": null,
+      "tipKey": null,
+      "behindGap": 1.036504261446874,
+      "mistakes": 1,
+      "mistakeActive": true,
+      "driftTier": 0,
+      "padDs": 454.0013124936343,
+      "padCount": 5,
+      "speed": 282,
+      "nitro": 60,
+      "paused": false,
+      "carPos": [
+        1748,
+        2019,
+        0.01
+      ],
+      "camPos": [
+        127.9,
+        4.3,
+        161.4
+      ]
+    }
+  },
+  "errors": [],
+  "failed_requests": [],
+  "failures": [],
+  "verdict": "PASS"
+}
